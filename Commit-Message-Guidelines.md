@@ -95,12 +95,6 @@ DEPRECATED: <what is deprecated>
 <BLANK LINE>
 Closes #<pr number>
 ```
-#### 주요 변경 사항 
-
-types | possible emoji(s)
-:-- |:--
-!BREAKING CHANGE | :boom: 
-!HOTFIX | :ambulance: 
 
 ### Revert commits
 이전 커밋을 되돌리는 커밋의 경우, **`revert:`** 로 시작하며, 되돌린 커밋의 헤더로 이어져야 합니다.  

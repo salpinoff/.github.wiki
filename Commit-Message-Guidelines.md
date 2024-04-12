@@ -50,21 +50,18 @@
 
 ##### Emoji guide  
 빠르고 명확한 소통을 위해 `<type>`과 상응하는 이모지(emoji)를 추가하여 표시합니다.  
+해당 작업은 Git Hook(prepare-commit-msg)을 통해 처리합니다.
 
-해당 작업은 Git Hook(prepare-commit-msg)을 통해 자동화하여 처리합니다.
-
-types | possible emoji(s)
-:-- |:--
-feat | :sparkles: 
-fix | :bug: 
-docs | :memo: 
-style | :art: 
-refactor | :recycle: 
-test | :white_check_mark: 
-perf | :zap: 
-chore | :package:
-build |
-ci | 
+* **feat**: :sparkles: `:sparkles:`
+* **fix**: :bug: `:bug:`
+* **docs**: :memo: `:memo:`
+* **style**: :art: `:art:`
+* **refactor**: :recycle: `:recycle:`
+* **test**: :white_check_mark: `:white_check_mark:`
+* **perf**: :zap: `:zap:`
+* **chore**: :package: `:package:`
+* **build**: :green_heart: `:green_heart:`
+* **ci**: :wrench: `:wrench:`
 
 ##### Scope
 `<scope>`는 영향을 받는 **npm package의 이름**이어야 합니다. 
@@ -72,10 +69,12 @@ ci |
 #### Commit Message Body
 마찬가지로 명령형과 현재 시제를 사용합니다. ("fix" not "fixed" nor "fixes".)
 
-커밋 메시지의 본문에서는 **변경 동기**를 설명합니다. 변경이 미치는 영향을 설명하기 위해 이전 동작과 새 동작을 비교를 포함할 수 있습니다. 
+커밋 메시지의 본문에서는 *변경 동기*를 설명합니다.  
+변경으로 인한 영향을 설명하기 위해 이전 동작과 새 동작을 비교를 포함할 수 있습니다. 
 
 #### Commit Message Footer
-(breaking changes)를 포함될 수 있으며 관련된 GitHub issues, Jira tickets 및 기타 PR을 참고하는 곳이기도 합니다. 
+커밋 메시지의 꼬리말에서는 breaking changes나 deprecations에 대한 정보를 포함합니다.  
+그리고 또한 GitHub issues, Jira tickets 및 기타 해당 commit으로 닫히거나 관련된 PR을 참조할 수 있는 곳입니다.  
 
 예시는 다음과 같습니다:
 ```
@@ -97,7 +96,7 @@ Closes #<pr number>
 ```
 
 ### Revert commits
-이전 커밋을 되돌리는 커밋의 경우, **`revert:`** 로 시작하며, 되돌린 커밋의 헤더로 이어져야 합니다.  
+이전 커밋을 되돌리는 커밋의 경우, **`revert: `** 로 시작하며, 되돌린 커밋의 헤더로 이어져야 합니다.  
 
 커밋 메시지 본문의 내용은 다음을 포함해야 합니다: 
 

@@ -50,7 +50,7 @@
 
 ##### Emoji guide  
 빠르고 명확한 소통을 위해 `<type>`과 상응하는 이모지(emoji)를 추가하여 표시합니다.  
-해당 작업은 Git Hook(prepare-commit-msg)을 통해 처리합니다.
+해당 작업은 Git Hooks를 통해 처리합니다.
 
 * **feat**: :sparkles: `:sparkles:`
 * **fix**: :bug: `:bug:`
